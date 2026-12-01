@@ -6,13 +6,12 @@ production broke on Monday morning. Validates the line against the
 gate (1-200 characters, non-blank, single line) and writes it to
 /output/entry.txt with no trailing newline. Deterministic, no network.
 
-The joke: the deploy itself was fine, the break comes from a cron job
-that took one look at the weekend backlog and quit on the spot.
+The joke: Friday's 4:59pm 'quick fix' finally showed up for work on Monday.
 """
 
 import os
 
-ENTRY = "fix(prod): Monday's deploy was fine until the cron job woke up, saw the weekend's backlog, and filed for early retirement"
+ENTRY = "fix(prod): Friday's 4:59pm 'quick fix' finally clocked in on Monday"
 
 
 def main() -> None:

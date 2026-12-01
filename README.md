@@ -8,9 +8,9 @@ Entry for the [The Monday Morning Commit Message](https://make.fun/bounty/u-carb
 
 ## The commit message
 
-> fix(prod): Monday's deploy was fine until the cron job woke up, saw the weekend's backlog, and filed for early retirement
+> fix(prod): Friday's 4:59pm 'quick fix' finally clocked in on Monday
 
-121 characters, one sentence, inside the 1–200 character gate.
+67 characters, one sentence, inside the 1–200 character gate.
 
 ## How it works
 
